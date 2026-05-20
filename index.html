@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chai CSS Engine Demo</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    p {
+      text-align: center;
+      color: #555;
+      margin-bottom: 40px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .code {
+      margin-top: 15px;
+      font-size: 14px;
+      background: #f8f8f8;
+      padding: 10px;
+      border-radius: 6px;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>☕ Chai CSS Engine</h1>
+
+  <p>
+    A mini utility-first CSS engine inspired by Tailwind CSS
+  </p>
+
+  <div class="container">
+
+    <!-- CARD 1 -->
+    <div class="card chai-p-20 chai-bg-red chai-text-white chai-rounded-20">
+      <h2>Padding Utility</h2>
+
+      <div class="code">
+        chai-p-20
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card chai-p-20 chai-bg-blue chai-text-white chai-rounded-10">
+      <h2>Background Utility</h2>
+
+      <div class="code">
+        chai-bg-blue
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card chai-p-30 chai-bg-green chai-text-white chai-rounded-30">
+      <h2>Border Radius</h2>
+
+      <div class="code">
+        chai-rounded-30
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card chai-p-20 chai-bg-black chai-text-yellow chai-fs-30 chai-rounded-15">
+      <h2>Font Size Utility</h2>
+
+      <div class="code">
+        chai-fs-30
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="card chai-p-40 chai-bg-purple chai-text-white chai-rounded-25">
+      <h2>Multiple Utilities</h2>
+
+      <div class="code">
+        chai-p-40 chai-bg-purple chai-rounded-25
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="card chai-p-20 chai-m-20 chai-bg-orange chai-text-black chai-rounded-20">
+      <h2>Margin Utility</h2>
+
+      <div class="code">
+        chai-m-20
+      </div>
+    </div>
+
+  </div>
+
+  <script src="engine.js"></script>
+
+</body>
+</html>
